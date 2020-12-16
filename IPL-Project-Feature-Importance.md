@@ -51,3 +51,4 @@ Removing other redundant features such was WickDown and WickTaken
 
 
 
+[Next Step: Fitting Model](https://github.com/snehaldhadge/BDA696_MachineLearning/wiki/IPL-Project-Model)
