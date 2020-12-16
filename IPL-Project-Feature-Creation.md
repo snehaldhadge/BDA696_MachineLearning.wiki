@@ -1,7 +1,7 @@
 ## Feature Creation
 Deliveries contain ball-by-ball data for all the IPL matches. First step was to aggregate the data to get match level statistics per inning such as:
 <table>
-    <tr><th>Features</th><th>Description</th><th></tr>
+    <tr><th>Features</th><th>Description</th></tr>
     <tr><td>Total Runs</td><td>Runs Scored by the Batting Team</td></tr>
     <tr><td>Over</td><td>How many Overs did the match last</td></tr>
     <tr><td>Total No balls</td><td>Total No balls bowled</td></tr>
@@ -14,6 +14,7 @@ Deliveries contain ball-by-ball data for all the IPL matches. First step was to 
     <tr><td>Total Penalty Runs </td><td>Total Penalty Runs</td></tr>
     <tr><td>Total Wickets Taken/Lost </td><td>Total Wickets down in the match</td></tr>
 </table>
+
 
 Batting and Bowling Statistics were calculated for each match per inning such as
 
@@ -36,7 +37,7 @@ Batting and Bowling Statistics were calculated for each match per inning such as
 Other Match level statistics were calculated such as
  
 <table>
-    <tr><th>Features</th><th>Description</th><th></tr>
+    <tr><th>Features</th><th>Description</th></tr>
     <tr><td>Home_team_Win</td><td>Did Home Team Win the Match then 1</td></tr>
     <tr><td>Away_Team_Win</td><td>Did Away Team Win the Match then 1</td></tr>
     <tr><td>Home_Toss_Win</td><td>Did Home Team Win the Toss then 1</td></tr>
@@ -45,7 +46,7 @@ Other Match level statistics were calculated such as
     <tr><td>Away_Toss_Bat</td><td>Did Away Team Win the Toss and elect to Bat then 1 else 0</td></tr>
 </table>
 
-
+### [Next Step: Feature Engineering](https://github.com/snehaldhadge/BDA696_MachineLearning/wiki/IPL-Project-Feature-Engineering)
 
 
 
