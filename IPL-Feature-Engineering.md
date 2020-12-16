@@ -1,0 +1,1 @@
+Rolling Batting, Bowling and Other Statistics were calculated for each team for all the matches previously played
