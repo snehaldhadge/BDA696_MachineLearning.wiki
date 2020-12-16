@@ -15,3 +15,6 @@ matches.csv contains details related to the match such as location, contesting t
 
 deliveries.csv is the ball-by-ball data of all the IPL matches including data of the batting team, batsman, bowler, non-striker, runs scored, etc.
 
+## Project Flow:
+1. [Feature Creation](https://github.com/snehaldhadge/BDA696_MachineLearning/wiki/IPL-Project-Feature-Creation)
+2. [Feature Engineering](https://github.com/snehaldhadge/BDA696_MachineLearning/wiki/IPL-Project-Feature-Engineering)
