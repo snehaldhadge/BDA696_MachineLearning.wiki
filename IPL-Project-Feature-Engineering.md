@@ -46,7 +46,15 @@ Other Match level statistics were calculated such as
     <tr><td>Away_Toss_Bat</td><td>Did Away Team Win the Toss and elect to Bat then 1 else 0</td></tr>
 </table>
 
-### [Next Step: Feature Engineering](https://github.com/snehaldhadge/BDA696_MachineLearning/wiki/IPL-Project-Feature-Engineering)
+## Feature Engineering
+
+Steps:
+1. Rolling Batting Average were calculated for Home and Away team for all the matches played previously.
+2. Rolling Bowling Average were calculated for Home and Away team for all the matches played previously.
+3. Rolling Other Statistics such as Average number of previous wins, Average number of Toss Wins, Average Wins by batting first.
+4. Difference in the performance of HomeTeam and AwayTeam were taken to determine performance of HomeTeam over AwayTeam
+
+### [Next Step: Feature Importance](https://github.com/snehaldhadge/BDA696_MachineLearning/wiki/IPL-Project-Feature-Engineering)
 
 
 
