@@ -29,14 +29,4 @@ Weak Predictors were
 >    BattingAverage is Runs Scored/NumberofWickets therefore there is a high correlation.`
 >    BowlingAverage and BowlingStrikeRate though are bowling metrics but both are equally important.`
 
-
-## Feature Engineering
-
-Combining the weak and highly correlated feature to form new feature
-> <table>
-> <tr><th>Feature</th><th>Description</th></tr>
-> <tr><td>Batting Index</td><td>BattingAverage * Batting Strike Rate</td></tr>
-> <tr><td>Bowling Index</td><td>BowlingAverage * Bowling Strike Rate</td></tr>
-> </table>
-Removing other redundant features such was WickDown and WickTaken
-
+More Feature Engineering
