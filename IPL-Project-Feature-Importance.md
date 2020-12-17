@@ -29,4 +29,4 @@ Weak Predictors were
 >    BattingAverage is Runs Scored/NumberofWickets therefore there is a high correlation.`
 >    BowlingAverage and BowlingStrikeRate though are bowling metrics but both are equally important.`
 
-More Feature Engineering
+[Nest Step: More Feature Engineering](https://github.com/snehaldhadge/BDA696_MachineLearning/wiki/IPL-Project-Feature-Engineering-2)
