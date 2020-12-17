@@ -19,4 +19,4 @@ deliveries.csv is the ball-by-ball data of all the IPL matches including data of
 1. [Feature Engineering](https://github.com/snehaldhadge/BDA696_MachineLearning/wiki/IPL-Project-Feature-Engineering)
 2. [Feature Analysis](https://github.com/snehaldhadge/BDA696_MachineLearning/wiki/IPL-Project-Feature-Importance)
 3. [Building Model and Evaluation](https://github.com/snehaldhadge/BDA696_MachineLearning/wiki/IPL-Project-Model)
-4. Conclusion and Recommendation
+4. [Conclusion and Recommendation](https://github.com/snehaldhadge/BDA696_MachineLearning/wiki/IPL-Project-Conclusion-and-Recommendation)
