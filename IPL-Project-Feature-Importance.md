@@ -5,14 +5,18 @@
 >    RandomForest Feature Importance indicates that Toss Winning is an important feature followed by Extras, Bowling Economy Rate, AverageRuns 
 >    scored and WickDown
 
-2. Difference with Mean of Response Weighted Top 5 features
+2. Difference with Mean of Response Weighted some features 
 > <table>
-> <tr><th>Feature</th></tr>
-> <tr><td>Net Run rate</td></tr>
-> <tr><td>Bowling Economy</td></tr>
-> <tr><td>Batting Strike Rate</td></tr>
-> <tr><td>Batting Average</td></tr>
-> <tr><td>Bowling Average</td></tr>
+> <tr><th>Good Feature</th></tr>
+> <tr><td>Fours</td><td><img src ="https://user-images.githubusercontent.com/6909574/102554264-49e69200-4079-11eb-84bf-18b2b23c8710.png" height="400" width="400"/></td></tr>
+> <tr><td>Fifties</td><td><img src ="https://user-images.githubusercontent.com/6909574/102554162-13107c00-4079-11eb-95ac-79829ecc8a7d.png" height="400" width="400"/></td></tr>
+> </table>
+
+Weak Predictors were
+> <table>
+> <tr><th>Weak Feature</th></tr>
+> <tr><td>WickTaken</td><td><img src ="https://user-images.githubusercontent.com/6909574/102555096-ecebdb80-407a-11eb-9bb8-74f8b0bfe2a4.png" height="400" width="400"/></td></tr>
+> <tr><td>Bowling Strike Rate</td><td><img src ="https://user-images.githubusercontent.com/6909574/102554545-e741c600-4079-11eb-8164-84ed4a7dc5ec.png" height="400" width="400" /></td></tr>
 > </table>
 
 
@@ -28,7 +32,7 @@
 
 ## Feature Engineering
 
-Combining Batting Average and Batting Strike Rate to form new feature
+Combining the weak and highly correlated feature to form new feature
 > <table>
 > <tr><th>Feature</th><th>Description</th></tr>
 > <tr><td>Batting Index</td><td>BattingAverage * Batting Strike Rate</td></tr>
@@ -36,19 +40,3 @@ Combining Batting Average and Batting Strike Rate to form new feature
 > </table>
 Removing other redundant features such was WickDown and WickTaken
 
-1. Difference with Mean of Response Weighted Top 5 features:
-
-<table>
-<tr><th>Feature</th></tr>
-<tr><td>Batting Index</td></tr>
-<tr><td>Net Run rate</td></tr>
-<tr><td>Bowling Index</td></tr>
-<tr><td>Bowling Economy</td></tr>
-<tr><td>Extras</td></tr>
-</table>
-
-2. 
-
-
-
-[Next Step: Fitting Model](https://github.com/snehaldhadge/BDA696_MachineLearning/wiki/IPL-Project-Model)
