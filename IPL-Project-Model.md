@@ -10,3 +10,6 @@
 
 ## Neural Network with 2 Hidden Layers were evaluated
 Neural Network Accuracy:
+
+
+Next Step: [Conclusion and Recommendation](https://github.com/snehaldhadge/BDA696_MachineLearning/wiki/IPL-Project-Conclusion-and-Recommendation)
