@@ -2,7 +2,7 @@
 ## Feature Engineering
 
 ### Brute Force plot for feature Bowling Average and Bowling Strike Rate
-<img src ="https://user-images.githubusercontent.com/6909574/102557200-79989880-407f-11eb-8cfc-c782b48012a2.png" height="500" width="500"/>
+<img src ="https://user-images.githubusercontent.com/6909574/102557200-79989880-407f-11eb-8cfc-c782b48012a2.png" height="500" width="600"/>
 
 ### Combining the weak and highly correlated feature to form new feature
 > <table>
