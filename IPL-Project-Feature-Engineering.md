@@ -54,7 +54,7 @@ Steps:
 3. Rolling Other Statistics such as Average number of previous wins, Average number of Toss Wins, Average Wins by batting first.
 4. Difference in the performance of HomeTeam and AwayTeam were taken to determine performance of HomeTeam over AwayTeam
 
-### [Next Step: Feature Importance](https://github.com/snehaldhadge/BDA696_MachineLearning/wiki/IPL-Project-Feature-Engineering)
+### [Next Step: Feature Importance](https://github.com/snehaldhadge/BDA696_MachineLearning/wiki/IPL-Project-Feature-Importance)
 
 
 
