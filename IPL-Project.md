@@ -15,6 +15,9 @@ matches.csv contains details related to the match such as location, contesting t
 
 deliveries.csv is the ball-by-ball data of all the IPL matches including data of the batting team, batsman, bowler, non-striker, runs scored, etc.
 
+## Aim of the Project:
+To predict if the Home team will win a given match.
+
 ## Project Flow:
 1. [Feature Engineering](https://github.com/snehaldhadge/BDA696_MachineLearning/wiki/IPL-Project-Feature-Engineering)
 2. [Feature Analysis](https://github.com/snehaldhadge/BDA696_MachineLearning/wiki/IPL-Project-Feature-Importance)
